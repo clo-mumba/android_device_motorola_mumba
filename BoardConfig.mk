@@ -14,6 +14,9 @@ include vendor/neoteric/target/board/BoardConfigNeoteric.mk
 # Bootloader
 TARGET_BOOTLOADER_BOARD_NAME := $(PRODUCT_DEVICE)
 
+# Camera
+TARGET_CAMERA_SERVICE_EXT_LIB := //$(DEVICE_PATH):libcameraservice_extension.mumba
+
 # Display
 TARGET_SCREEN_DENSITY := 390
 
