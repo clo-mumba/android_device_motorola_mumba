@@ -32,3 +32,4 @@ BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := $(BOARD_AVB_ROLLBACK_INDEX)
 
 # Vendor
 include vendor/motorola/mumba/BoardConfigVendor.mk
+include vendor/motorola/mumba-motcamera/BoardConfigVendor.mk
