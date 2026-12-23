@@ -13,6 +13,9 @@ $(call inherit-product, device/motorola/mumba/device.mk)
 # Platform (required before neoteric-target.mk inherits device/qcom/common/common.mk)
 TARGET_BOARD_PLATFORM := parrot
 
+# Power-off alarm
+$(call inherit-product, vendor/qcom/common/system/alarm/alarm-vendor.mk)
+
 # Inherit some common NeotericOS stuff.
 $(call inherit-product, vendor/neoteric/target/product/neoteric-target.mk)
 
