@@ -44,7 +44,8 @@ TARGET_PERF_VARIANT := parrotlite
 # QTI Common Components
 TARGET_COMMON_QTI_COMPONENTS := \
     audio \
-    av
+    av \
+    bt
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
