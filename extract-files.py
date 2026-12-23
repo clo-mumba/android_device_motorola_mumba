@@ -19,7 +19,6 @@ namespace_imports = [
     'hardware/motorola',
     'hardware/qcom-caf/sm8450-6.6',
     'vendor/motorola/sm6450-common',
-    'vendor/qcom/opensource/commonsys-intf/display',
 ]
 
 blob_fixups: blob_fixups_user_type = {
