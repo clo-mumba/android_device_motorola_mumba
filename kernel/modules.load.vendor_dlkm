@@ -8,3 +8,5 @@ chipone_tddi_v3_mmi.ko
 ilitek_v4_mmi.ko
 fm_ctrl.ko
 anc_fps_mmi.ko
+leds_aw99703.ko
+ktd3136_bl.ko
