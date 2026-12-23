@@ -1,0 +1,8 @@
+[
+  {
+    "remote": "github",
+    "repository": "Motorola-Parrot/android_device_motorola_sm6450-common",
+    "target_path": "device/motorola/sm6450-common",
+    "revision": "lineage-24.0"
+  }
+]
