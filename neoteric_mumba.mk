@@ -10,10 +10,13 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from mumba device
 $(call inherit-product, device/motorola/mumba/device.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Platform (required before neoteric-target.mk inherits device/qcom/common/common.mk)
+TARGET_BOARD_PLATFORM := parrot
 
-PRODUCT_NAME := lineage_mumba
+# Inherit some common NeotericOS stuff.
+$(call inherit-product, vendor/neoteric/target/product/neoteric-target.mk)
+
+PRODUCT_NAME := neoteric_mumba
 PRODUCT_DEVICE := mumba
 PRODUCT_MANUFACTURER := motorola
 PRODUCT_BRAND := motorola
