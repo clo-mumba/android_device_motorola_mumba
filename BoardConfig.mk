@@ -18,6 +18,9 @@ TARGET_SCREEN_DENSITY := 390
 BOARD_SUPER_PARTITION_SIZE := 8589934592
 BOARD_MOT_DP_GROUP_SIZE := 8585740288
 
+# Power HAL
+TARGET_TAP_TO_WAKE_NODE := /sys/class/touchscreen/primary/gesture
+
 # Properties
 TARGET_PRODUCT_PROP += $(DEVICE_PATH)/configs/properties/product.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/configs/properties/vendor.prop
