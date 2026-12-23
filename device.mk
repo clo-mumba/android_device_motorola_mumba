@@ -47,7 +47,8 @@ TARGET_COMMON_QTI_COMPONENTS := \
     av \
     bt \
     overlay \
-    usb
+    usb \
+    vibrator
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
