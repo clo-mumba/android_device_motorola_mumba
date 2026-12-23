@@ -41,6 +41,10 @@ $(foreach sku, $(DEVICE_NON_NFC_SKUS), \
 # Perf
 TARGET_PERF_VARIANT := parrotlite
 
+# QTI Common Components
+TARGET_COMMON_QTI_COMPONENTS := \
+    audio
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
