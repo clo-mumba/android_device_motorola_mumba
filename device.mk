@@ -50,7 +50,8 @@ TARGET_COMMON_QTI_COMPONENTS := \
     overlay \
     usb \
     vibrator \
-    wfd
+    wfd \
+    wlan
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
