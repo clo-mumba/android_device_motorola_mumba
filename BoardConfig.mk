@@ -8,6 +8,9 @@ DEVICE_PATH := device/motorola/mumba
 # Inherit from motorola sm6450-common
 include device/motorola/sm6450-common/BoardConfigCommon.mk
 
+# Inherit NeotericOS board config
+include vendor/neoteric/target/board/BoardConfigNeoteric.mk
+
 # Display
 TARGET_SCREEN_DENSITY := 390
 
