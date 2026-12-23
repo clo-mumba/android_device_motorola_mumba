@@ -33,7 +33,6 @@ PRODUCT_PACKAGES += \
 # Overlays
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
-    SettingsResDevice \
     SystemUIResDevice
 
 # NFC
