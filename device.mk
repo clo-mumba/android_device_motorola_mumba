@@ -48,6 +48,7 @@ $(foreach sku, $(DEVICE_NON_NFC_SKUS), \
     $(LOCAL_PATH)/configs/permissions/unavail.android.hardware.nfc.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_$(sku)/unavail.android.hardware.nfc.xml)
 
 # Perf
+TARGET_PROVIDES_QTI_PERF_BLOBS := true
 TARGET_PERF_VARIANT := parrotlite
 
 # QTI Common Components
@@ -57,6 +58,7 @@ TARGET_COMMON_QTI_COMPONENTS := \
     bt \
     charging \
     overlay \
+    perf \
     usb \
     vibrator \
     wfd \
