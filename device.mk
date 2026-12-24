@@ -32,6 +32,7 @@ TARGET_USES_KERNEL_PLATFORM := false
 # Overlays
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
+    SettingsResDevice \
     SystemUIResDevice
 
 # NFC
@@ -52,7 +53,6 @@ TARGET_COMMON_QTI_COMPONENTS := \
     av \
     bt \
     charging \
-    gps \
     overlay \
     usb \
     vibrator \

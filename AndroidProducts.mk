@@ -4,4 +4,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/neoteric_mumba.mk
+    $(LOCAL_DIR)/aospa_mumba.mk
+
+COMMON_LUNCH_CHOICES := \
+    aospa_mumba-userdebug

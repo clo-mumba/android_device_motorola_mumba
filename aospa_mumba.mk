@@ -5,21 +5,36 @@
 
 # Inherit from those products. Most specific first.
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
-$(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
+$(call inherit-product, $(SRC_TARGET_DIR)/product/aosp_base_telephony.mk)
 
 # Inherit from mumba device
 $(call inherit-product, device/motorola/mumba/device.mk)
 
-# Platform (required before neoteric-target.mk inherits device/qcom/common/common.mk)
+# Platform (required before aospa-target.mk inherits device/qcom/common/common.mk)
 TARGET_BOARD_PLATFORM := parrot
+
+# GPS
+$(call inherit-product, device/qcom/common/system/gps/qti-gps.mk)
+
+PRODUCT_SOONG_NAMESPACES += \
+    device/qcom/common/vendor/gps
+
+PRODUCT_PACKAGES += \
+    QCOMGPSFrameworksOverlay
+
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.location.gps.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.location.gps.xml
 
 # Power-off alarm
 $(call inherit-product, vendor/qcom/common/system/alarm/alarm-vendor.mk)
 
-# Inherit some common NeotericOS stuff.
-$(call inherit-product, vendor/neoteric/target/product/neoteric-target.mk)
+# Inherit from the AOSPA configuration.
+$(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
 
-PRODUCT_NAME := neoteric_mumba
+# Boot animation
+TARGET_BOOT_ANIMATION_RES := 1080
+
+PRODUCT_NAME := aospa_mumba
 PRODUCT_DEVICE := mumba
 PRODUCT_MANUFACTURER := motorola
 PRODUCT_BRAND := motorola
