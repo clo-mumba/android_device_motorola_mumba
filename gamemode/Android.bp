@@ -1,0 +1,41 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app {
+    name: "MumbaGameMode",
+    defaults: [
+        "SettingsLibDefaults",
+    ],
+    srcs: [
+        "src/**/*.kt",
+        "src/**/*.java",
+    ],
+    resource_dirs: ["res"],
+    certificate: "platform",
+    platform_apis: true,
+    privileged: true,
+    system_ext_specific: true,
+    static_libs: [
+        "SettingsLib",
+        "androidx.core_core",
+        "androidx.preference_preference",
+    ],
+    kotlincflags: [
+        "-Xjvm-default=all",
+    ],
+    optimize: {
+        enabled: false,
+    },
+    required: [
+        "privapp_whitelist_org.lostsignal.gamemode.xml",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp_whitelist_org.lostsignal.gamemode.xml",
+    src: "permissions/privapp_whitelist_org.lostsignal.gamemode.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}

@@ -1,0 +1,5 @@
+# KProfiles
+type sysfs_kprofiles, sysfs_type, fs_type;
+
+# UFS Storage Health
+type sysfs_ufs_health, sysfs_type, fs_type;

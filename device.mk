@@ -24,6 +24,7 @@ TARGET_SCREEN_DENSITY := 390
 # Init
 PRODUCT_PACKAGES += \
     init.mmi.overlay.rc \
+    init.mumba.parts.rc \
     init.vendor.st21nfc.rc \
     init.oem.fingerprint2.sh
 
@@ -46,6 +47,11 @@ DEVICE_NON_NFC_SKUS := b d
 PRODUCT_COPY_FILES += \
 $(foreach sku, $(DEVICE_NON_NFC_SKUS), \
     $(LOCAL_PATH)/configs/permissions/unavail.android.hardware.nfc.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_$(sku)/unavail.android.hardware.nfc.xml)
+
+# Parts
+PRODUCT_PACKAGES += \
+    MumbaGameMode \
+    MumbaParts
 
 # Perf
 TARGET_PROVIDES_QTI_PERF_BLOBS := true

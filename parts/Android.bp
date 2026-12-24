@@ -1,0 +1,44 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app {
+    name: "MumbaParts",
+    defaults: [
+        "SettingsLibDefaults",
+        "platform_app_defaults",
+    ],
+    srcs: [
+        "src/**/*.kt",
+        "src/**/*.java",
+    ],
+    certificate: "platform",
+    resource_dirs: ["res"],
+    platform_apis: true,
+    system_ext_specific: true,
+    privileged: true,
+    init_rc: ["init.mumba.parts.system.rc"],
+    static_libs: [
+        "SettingsLib",
+        "androidx.core_core",
+        "androidx.preference_preference",
+    ],
+    kotlincflags: [
+        "-Xjvm-default=all",
+    ],
+    optimize: {
+        enabled: true,
+        proguard_flags_files: ["proguard.flags"],
+    },
+    required: [
+        "privapp_whitelist_org.lineageos.settings.xml",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp_whitelist_org.lineageos.settings.xml",
+    src: "permissions/privapp_whitelist_org.lineageos.settings.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
