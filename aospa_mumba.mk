@@ -28,6 +28,9 @@ PRODUCT_COPY_FILES += \
 # Power-off alarm
 $(call inherit-product, vendor/qcom/common/system/alarm/alarm-vendor.mk)
 
+# Blur
+TARGET_USES_BLUR := true
+
 # Inherit from the AOSPA configuration.
 $(call inherit-product, vendor/aospa/target/product/aospa-target.mk)
 
