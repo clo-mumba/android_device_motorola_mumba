@@ -24,6 +24,11 @@ PRODUCT_PACKAGES += \
     init.vendor.st21nfc.rc \
     init.oem.fingerprint2.sh
 
+# Kernel
+KERNEL_PREBUILT_DIR := device/motorola/mumba-kernel
+TARGET_KERNEL_VERSION := 6.6
+TARGET_USES_KERNEL_PLATFORM := false
+
 # Overlays
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
