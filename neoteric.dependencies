@@ -7,6 +7,12 @@
   },
   {
     "remote": "github",
+    "repository": "clo-mumba/android_hardware_dolby",
+    "target_path": "hardware/dolby",
+    "revision": "celerity"
+  },
+  {
+    "remote": "github",
     "repository": "clo-mumba/android_hardware_motorola",
     "target_path": "hardware/motorola",
     "revision": "lineage-24.0"
@@ -34,6 +40,12 @@
     "repository": "clo-mumba/proprietary_vendor_motorola_mumba",
     "target_path": "vendor/motorola/mumba",
     "revision": "lineage-24.0"
+  },
+  {
+    "remote": "github",
+    "repository": "clo-mumba/proprietary_vendor_motorola_mumba-motcamera",
+    "target_path": "vendor/motorola/mumba-motcamera",
+    "revision": "celerity"
   },
   {
     "remote": "github",
